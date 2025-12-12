@@ -1,0 +1,135 @@
+{
+  "contacts": [
+    {
+      "_id": "mizuto43oeak2o47j7",
+      "isFavorite": true,
+      "createdAt": "2025-12-10T10:16:21.076Z",
+      "name": "wqt",
+      "remark": "ww",
+      "contactMethods": [
+        {
+          "type": "phone",
+          "value": "18259528555",
+          "label": ""
+        }
+      ]
+    },
+    {
+      "_id": "mizwzz009gfrq4gwutd",
+      "isFavorite": false,
+      "createdAt": "2025-12-10T11:17:14.352Z",
+      "name": "wqt",
+      "contactMethods": [
+        {
+          "type": "phone",
+          "value": "18259528555",
+          "label": ""
+        }
+      ]
+    },
+    {
+      "_id": "mizwzz09hfmfc3alyxe",
+      "isFavorite": true,
+      "createdAt": "2025-12-10T11:17:14.361Z",
+      "name": "张三",
+      "contactMethods": [
+        {
+          "type": "phone",
+          "value": "13800138000",
+          "label": "工作"
+        },
+        {
+          "type": "phone",
+          "value": "13900139000",
+          "label": "个人"
+        },
+        {
+          "type": "email",
+          "value": "zhangsan@work.com",
+          "label": "工作"
+        },
+        {
+          "type": "email",
+          "value": "zhangsan@personal.com",
+          "label": "个人"
+        },
+        {
+          "type": "social",
+          "value": "zhangsan_wechat",
+          "label": "微信"
+        },
+        {
+          "type": "social",
+          "value": "123456789",
+          "label": "QQ"
+        },
+        {
+          "type": "address",
+          "value": "北京市朝阳区建国路1号",
+          "label": "家庭"
+        },
+        {
+          "type": "address",
+          "value": "上海市浦东新区陆家嘴金融中心",
+          "label": "公司"
+        }
+      ]
+    },
+    {
+      "_id": "mizwzz0b9tgu66avxie",
+      "isFavorite": false,
+      "createdAt": "2025-12-10T11:17:14.363Z",
+      "name": "李四",
+      "contactMethods": [
+        {
+          "type": "phone",
+          "value": "13700137000",
+          "label": "工作"
+        },
+        {
+          "type": "email",
+          "value": "lisi@company.com",
+          "label": "工作"
+        },
+        {
+          "type": "social",
+          "value": "lisi_wechat",
+          "label": "微信"
+        },
+        {
+          "type": "address",
+          "value": "广州市天河区珠江新城",
+          "label": "公司"
+        }
+      ]
+    },
+    {
+      "_id": "mizwzz0ea8dvdedc1lf",
+      "isFavorite": true,
+      "createdAt": "2025-12-10T11:17:14.366Z",
+      "name": "王五",
+      "contactMethods": [
+        {
+          "type": "phone",
+          "value": "13600136000",
+          "label": "个人"
+        },
+        {
+          "type": "email",
+          "value": "wangwu@hotmail.com",
+          "label": "个人"
+        },
+        {
+          "type": "social",
+          "value": "wangwu_wechat",
+          "label": "微信"
+        },
+        {
+          "type": "address",
+          "value": "深圳市南山区科技园",
+          "label": "家庭"
+        }
+      ]
+    }
+  ]
+}
